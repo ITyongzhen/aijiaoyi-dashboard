@@ -1,0 +1,2123 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-02T11:30:08+08:00",
+  "timezone": "Asia/Shanghai",
+  "universe_updated_at": "2026-12-02T00:00:07+08:00",
+  "timeframes": [
+    "15m",
+    "1h",
+    "4h"
+  ],
+  "scan": {
+    "scanned_count": 90,
+    "candidate_count": 62,
+    "error_count": 0,
+    "degraded": false,
+    "public_messages": []
+  },
+  "markets": [
+    {
+      "symbol": "BTC-USDT",
+      "display_symbol": "BTC",
+      "rank": 1,
+      "last_price": 59683.1,
+      "change_24h_percent": -1.144,
+      "quote_volume_24h": 12453312890.99,
+      "candidates": [
+        {
+          "id": "BTC-USDT-1h-033d5f5ba192",
+          "timeframe": "1h",
+          "direction": "short",
+          "score": 84,
+          "setup": "低位旗形末端/紧凑下降蓄势候选",
+          "regime": "未分类",
+          "analysis_price": 59766.0,
+          "trigger": 59513.8,
+          "invalidation": 60497.1,
+          "reasons": [
+            "前段下行背景约 2.44ATR，随后形成6根紧凑停顿",
+            "高点推进 0.90ATR，4/5 段未明显上移",
+            "平均重叠 88%、区间宽度 2.17ATR；等待下破"
+          ],
+          "data_as_of_ms": 1796176800000,
+          "source": "Binance U本位永续",
+          "stage": "waiting_confirmation",
+          "importance": "⭐ 较高关注",
+          "proximity": "距关注位约 0.53 ATR，已经较近",
+          "distance_atr": 0.532758748164807,
+          "missing_confirmation": "等待突破结构边界和后续跟进，不在形态内部猜方向",
+          "notify_reason": "评分已达 78 分确认层",
+          "aligned_timeframes": [
+            "1h"
+          ],
+          "chart_url": "charts/BTC-USDT-1h-033d5f5ba192.png"
+        },
+        {
+          "id": "BTC-USDT-4h-cc4a92ac6752",
+          "timeframe": "4h",
+          "direction": "neutral",
+          "score": 75,
+          "setup": "长期横盘压缩/箱体末端",
+          "regime": "未分类",
+          "analysis_price": 59668.0,
+          "trigger": 64572.8,
+          "invalidation": 57256.5,
+          "reasons": [
+            "连续 60 根K线方向效率仅 0.01",
+            "平均K线重叠率 76%，方向反转占比 59%",
+            "整个箱体高度约 7.9 倍中位K线波幅",
+            "等待箱体任一侧有效突破和跟进，不预判方向"
+          ],
+          "data_as_of_ms": 1796155200000,
+          "source": "Binance U本位永续",
+          "stage": "forming",
+          "importance": "👀 提前留意",
+          "proximity": "距关注位约 2.33 ATR",
+          "distance_atr": 2.327882461966174,
+          "missing_confirmation": "等待任一边界突破，且后续完成K线给出跟进",
+          "notify_reason": "形态尚在形成，但价格已进入0.75 ATR关注区",
+          "aligned_timeframes": [
+            "4h"
+          ],
+          "chart_url": "charts/BTC-USDT-4h-cc4a92ac6752.png"
+        }
+      ]
+    },
+    {
+      "symbol": "ETH-USDT",
+      "display_symbol": "ETH",
+      "rank": 2,
+      "last_price": 1661.15,
+      "change_24h_percent": -2.263,
+      "quote_volume_24h": 6956464210.24,
+      "candidates": [
+        {
+          "id": "ETH-USDT-1h-8625a6407345",
+          "timeframe": "1h",
+          "direction": "short",
+          "score": 85,
+          "setup": "低位旗形末端/紧凑下降蓄势候选",
+          "regime": "未分类",
+          "analysis_price": 1662.45,
+          "trigger": 1648.41,
+          "invalidation": 1686.39,
+          "reasons": [
+            "前段下行背景约 2.75ATR，随后形成6根紧凑停顿",
+            "高点推进 0.89ATR，4/5 段未明显上移",
+            "平均重叠 84%、区间宽度 2.29ATR；等待下破"
+          ],
+          "data_as_of_ms": 1796176800000,
+          "source": "Binance U本位永续",
+          "stage": "waiting_confirmation",
+          "importance": "🔥 重点关注",
+          "proximity": "距关注位约 0.90 ATR",
+          "distance_atr": 0.9021976609690254,
+          "missing_confirmation": "等待突破结构边界和后续跟进，不在形态内部猜方向",
+          "notify_reason": "评分已达 78 分确认层",
+          "aligned_timeframes": [
+            "1h",
+            "4h"
+          ],
+          "chart_url": "charts/ETH-USDT-1h-8625a6407345.png"
+        },
+        {
+          "id": "ETH-USDT-4h-f2b606f11c98",
+          "timeframe": "4h",
+          "direction": "short",
+          "score": 83,
+          "setup": "区间上沿假突破反转候选",
+          "regime": "未分类",
+          "analysis_price": 1662.71,
+          "trigger": 1648.41,
+          "invalidation": 1725.9,
+          "reasons": [
+            "价格刺破20根K线区间上沿后重新收回区间",
+            "从假突破最高点回落 2.13 倍基准波幅",
+            "这是反转观察，不代表下根K线必然继续下跌"
+          ],
+          "data_as_of_ms": 1796155200000,
+          "source": "Binance U本位永续",
+          "stage": "waiting_confirmation",
+          "importance": "⭐ 较高关注",
+          "proximity": "距关注位约 0.43 ATR，已经较近",
+          "distance_atr": 0.4292103130533944,
+          "missing_confirmation": "等待反转方向确认，并保留区间边缘的价格优势",
+          "notify_reason": "评分已达 78 分确认层",
+          "aligned_timeframes": [
+            "1h",
+            "4h"
+          ],
+          "chart_url": "charts/ETH-USDT-4h-f2b606f11c98.png"
+        }
+      ]
+    },
+    {
+      "symbol": "ZEC-USDT",
+      "display_symbol": "ZEC",
+      "rank": 3,
+      "last_price": 796.52,
+      "change_24h_percent": -6.202,
+      "quote_volume_24h": 1535184446.9,
+      "candidates": [
+        {
+          "id": "ZEC-USDT-15m-e8c7635fbf05",
+          "timeframe": "15m",
+          "direction": "short",
+          "score": 90,
+          "setup": "低位旗形末端/紧凑下降蓄势候选",
+          "regime": "未分类",
+          "analysis_price": 805.72,
+          "trigger": 803.22,
+          "invalidation": 817.96,
+          "reasons": [
+            "前段下行背景约 7.02ATR，随后形成10根紧凑停顿",
+            "高点推进 0.90ATR，8/9 段未明显上移",
+            "平均重叠 92%、区间宽度 1.79ATR；等待下破"
+          ],
+          "data_as_of_ms": 1796180400000,
+          "source": "Binance U本位永续",
+          "stage": "waiting_confirmation",
+          "importance": "🔥 重点关注",
+          "proximity": "距关注位约 0.33 ATR，已经较近",
+          "distance_atr": 0.32669062397909143,
+          "missing_confirmation": "等待突破结构边界和后续跟进，不在形态内部猜方向",
+          "notify_reason": "评分已达 78 分确认层",
+          "aligned_timeframes": [
+            "15m",
+            "4h"
+          ],
+          "chart_url": "charts/ZEC-USDT-15m-e8c7635fbf05.png"
+        },
+        {
+          "id": "ZEC-USDT-4h-fd5ff4293ec2",
+          "timeframe": "4h",
+          "direction": "short",
+          "score": 81,
+          "setup": "区间上沿假突破反转候选",
+          "regime": "未分类",
+          "analysis_price": 826.26,
+          "trigger": 822.0,
+          "invalidation": 883.51,
+          "reasons": [
+            "价格刺破20根K线区间上沿后重新收回区间",
+            "从假突破最高点回落 1.84 倍基准波幅",
+            "这是反转观察，不代表下根K线必然继续下跌"
+          ],
+          "data_as_of_ms": 1796155200000,
+          "source": "Binance U本位永续",
+          "stage": "waiting_confirmation",
+          "importance": "⭐ 较高关注",
+          "proximity": "距关注位约 0.13 ATR，已经较近",
+          "distance_atr": 0.1280201947349438,
+          "missing_confirmation": "等待反转方向确认，并保留区间边缘的价格优势",
+          "notify_reason": "评分已达 78 分确认层",
+          "aligned_timeframes": [
+            "15m",
+            "4h"
+          ],
+          "chart_url": "charts/ZEC-USDT-4h-fd5ff4293ec2.png"
+        }
+      ]
+    },
+    {
+      "symbol": "EVAA-USDT",
+      "display_symbol": "EVAA",
+      "rank": 4,
+      "last_price": 13.0466,
+      "change_24h_percent": -5.81,
+      "quote_volume_24h": 1109012332.51548,
+      "candidates": [
+        {
+          "id": "EVAA-USDT-1h-a9f986a6ec3c",
+          "timeframe": "1h",
+          "direction": "short",
+          "score": 85,
+          "setup": "低位旗形末端/紧凑下降蓄势候选",
+          "regime": "未分类",
+          "analysis_price": 13.147,
+          "trigger": 13.042,
+          "invalidation": 16.44,
+          "reasons": [
+            "前段下行背景约 2.30ATR，随后形成12根紧凑停顿",
+            "高点推进 1.42ATR，9/11 段未明显上移",
+            "平均重叠 82%、区间宽度 1.96ATR；等待下破"
+          ],
+          "data_as_of_ms": 1796176800000,
+          "source": "Binance U本位永续",
+          "stage": "waiting_confirmation",
+          "importance": "🔥 重点关注",
+          "proximity": "距关注位约 0.09 ATR，已经较近",
+          "distance_atr": 0.08884864844282196,
+          "missing_confirmation": "等待突破结构边界和后续跟进，不在形态内部猜方向",
+          "notify_reason": "评分已达 78 分确认层",
+          "aligned_timeframes": [
+            "15m",
+            "1h"
+          ],
+          "chart_url": "charts/EVAA-USDT-1h-a9f986a6ec3c.png"
+        },
+        {
+          "id": "EVAA-USDT-15m-a58550c49fa7",
+          "timeframe": "15m",
+          "direction": "short",
+          "score": 78,
+          "setup": "区间向下突破后的首次回踩候选",
+          "regime": "未分类",
+          "analysis_price": 12.9863,
+          "trigger": 12.8844,
+          "invalidation": 13.8657,
+          "reasons": [
+            "20根K线区间向下突破并收在区间外",
+            "突破后5根内反抽原下沿但收盘受阻",
+            "等待反抽结构再次向下触发，不把突破当场追价"
+          ],
+          "data_as_of_ms": 1796180400000,
+          "source": "Binance U本位永续",
+          "stage": "waiting_confirmation",
+          "importance": "⭐ 较高关注",
+          "proximity": "距关注位约 0.23 ATR，已经较近",
+          "distance_atr": 0.2339516943704667,
+          "missing_confirmation": "等待回踩结束、重新突破关注位并出现跟进",
+          "notify_reason": "评分已达 78 分确认层",
+          "aligned_timeframes": [
+            "15m",
+            "1h"
+          ],
+          "chart_url": "charts/EVAA-USDT-15m-a58550c49fa7.png"
+        }
+      ]
+    },
+    {
+      "symbol": "SOL-USDT",
+      "display_symbol": "SOL",
+      "rank": 5,
+      "last_price": 72.17,
+      "change_24h_percent": -2.248,
+      "quote_volume_24h": 1052895810.8931,
+      "candidates": [
+        {
+          "id": "SOL-USDT-1h-c92828283c94",
+          "timeframe": "1h",
+          "direction": "neutral",
+          "score": 76,
+          "setup": "长期横盘压缩/箱体末端",
+          "regime": "未分类",
+          "analysis_price": 72.3,
+          "trigger": 74.23,
+          "invalidation": 69.68,
+          "reasons": [
+            "连续 60 根K线方向效率仅 0.01",
+            "平均K线重叠率 76%，方向反转占比 55%",
+            "整个箱体高度约 7.2 倍中位K线波幅",
+            "等待箱体任一侧有效突破和跟进，不预判方向"
+          ],
+          "data_as_of_ms": 1796176800000,
+          "source": "Binance U本位永续",
+          "stage": "forming",
+          "importance": "👀 提前留意",
+          "proximity": "距关注位约 3.08 ATR",
+          "distance_atr": 3.0806065442937025,
+          "missing_confirmation": "等待任一边界突破，且后续完成K线给出跟进",
+          "notify_reason": "形态尚在形成，但价格已进入0.75 ATR关注区",
+          "aligned_timeframes": [
+            "1h",
+            "4h"
+          ],
+          "chart_url": "charts/SOL-USDT-1h-c92828283c94.png"
+        },
+        {
+          "id": "SOL-USDT-4h-89023a35824f",
+          "timeframe": "4h",
+          "direction": "neutral",
+          "score": 73,
+          "setup": "长期横盘压缩/箱体末端",
+          "regime": "未分类",
+          "analysis_price": 72.44,
+          "trigger": 74.23,
+          "invalidation": 65.77,
+          "reasons": [
+            "连续 48 根K线方向效率仅 0.04",
+            "平均K线重叠率 80%，方向反转占比 50%",
+            "整个箱体高度约 6.9 倍中位K线波幅",
+            "等待箱体任一侧有效突破和跟进，不预判方向"
+          ],
+          "data_as_of_ms": 1796155200000,
+          "source": "Binance U本位永续",
+          "stage": "forming",
+          "importance": "👀 提前留意",
+          "proximity": "距关注位约 1.24 ATR",
+          "distance_atr": 1.2383258388101042,
+          "missing_confirmation": "等待任一边界突破，且后续完成K线给出跟进",
+          "notify_reason": "形态尚在形成，但价格已进入0.75 ATR关注区",
+          "aligned_timeframes": [
+            "1h",
+            "4h"
+          ],
+          "chart_url": "charts/SOL-USDT-4h-89023a35824f.png"
+        }
+      ]
+    },
+    {
+      "symbol": "RIVER-USDT",
+      "display_symbol": "RIVER",
+      "rank": 6,
+      "last_price": 0.7539,
+      "change_24h_percent": -30.169,
+      "quote_volume_24h": 678448845.08223,
+      "candidates": [
+        {
+          "id": "RIVER-USDT-1h-8ffcb9fad9bb",
+          "timeframe": "1h",
+          "direction": "short",
+          "score": 88,
+          "setup": "低位旗形末端/紧凑下降蓄势候选",
+          "regime": "未分类",
+          "analysis_price": 0.7594,
+          "trigger": 0.7501,
+          "invalidation": 0.8562,
+          "reasons": [
+            "前段下行背景约 4.89ATR，随后形成10根紧凑停顿",
+            "高点推进 0.69ATR，9/9 段未明显上移",
+            "平均重叠 84%、区间宽度 1.00ATR；等待下破"
+          ],
+          "data_as_of_ms": 1796176800000,
+          "source": "Binance U本位永续",
+          "stage": "waiting_confirmation",
+          "importance": "🔥 重点关注",
+          "proximity": "距关注位约 0.12 ATR，已经较近",
+          "distance_atr": 0.11609762187129358,
+          "missing_confirmation": "等待突破结构边界和后续跟进，不在形态内部猜方向",
+          "notify_reason": "评分已达 78 分确认层",
+          "aligned_timeframes": [
+            "15m",
+            "1h"
+          ],
+          "chart_url": "charts/RIVER-USDT-1h-8ffcb9fad9bb.png"
+        },
+        {
+          "id": "RIVER-USDT-15m-46ac66ce1865",
+          "timeframe": "15m",
+          "direction": "short",
+          "score": 86,
+          "setup": "低位旗形末端/紧凑下降蓄势候选",
+          "regime": "未分类",
+          "analysis_price": 0.7544,
+          "trigger": 0.7428,
+          "invalidation": 0.7829,
+          "reasons": [
+            "前段下行背景约 4.42ATR，随后形成8根紧凑停顿",
+            "高点推进 1.11ATR，6/7 段未明显上移",
+            "平均重叠 71%、区间宽度 2.35ATR；等待下破"
+          ],
+          "data_as_of_ms": 1796180400000,
+          "source": "Binance U本位永续",
+          "stage": "waiting_confirmation",
+          "importance": "🔥 重点关注",
+          "proximity": "距关注位约 0.60 ATR，已经较近",
+          "distance_atr": 0.5959414333418928,
+          "missing_confirmation": "等待突破结构边界和后续跟进，不在形态内部猜方向",
+          "notify_reason": "评分已达 78 分确认层",
+          "aligned_timeframes": [
+            "15m",
+            "1h"
+          ],
+          "chart_url": "charts/RIVER-USDT-15m-46ac66ce1865.png"
+        }
+      ]
+    },
+    {
+      "symbol": "HYPE-USDT",
+      "display_symbol": "HYPE",
+      "rank": 7,
+      "last_price": 66.488,
+      "change_24h_percent": -3.321,
+      "quote_volume_24h": 710315034.12807,
+      "candidates": [
+        {
+          "id": "HYPE-USDT-4h-7f91ef8cd4ed",
+          "timeframe": "4h",
+          "direction": "short",
+          "score": 86,
+          "setup": "区间上沿假突破反转 + 三次上推楔形共振",
+          "regime": "未分类",
+          "analysis_price": 67.74,
+          "trigger": 67.176,
+          "invalidation": 72.176,
+          "reasons": [
+            "价格刺破20根K线区间上沿后重新收回区间",
+            "三次上推 63.043→67.775→72.176",
+            "从假突破最高点回落 2.18 倍基准波幅",
+            "这是反转观察，不代表下根K线必然继续下跌",
+            "三段推进尺寸 3.55ATR→4.08ATR→4.24ATR",
+            "两次可见回调 1.76ATR→2.08ATR；整体跨度 33 根K线；路径效率 0.27"
+          ],
+          "data_as_of_ms": 1796155200000,
+          "source": "Binance U本位永续",
+          "stage": "waiting_confirmation",
+          "importance": "🔥 重点关注",
+          "proximity": "距关注位约 0.27 ATR，已经较近",
+          "distance_atr": 0.2718727404193747,
+          "missing_confirmation": "反转信号K已完成；只等关注位触发，若价格已走远则不追",
+          "notify_reason": "第三推后的反转信号K刚完成，在启动前提醒",
+          "aligned_timeframes": [
+            "15m",
+            "4h"
+          ],
+          "chart_url": "charts/HYPE-USDT-4h-7f91ef8cd4ed.png"
+        },
+        {
+          "id": "HYPE-USDT-15m-f979b3774050",
+          "timeframe": "15m",
+          "direction": "short",
+          "score": 73,
+          "setup": "区间向下突破后的首次回踩候选",
+          "regime": "未分类",
+          "analysis_price": 66.825,
+          "trigger": 66.69,
+          "invalidation": 67.046,
+          "reasons": [
+            "20根K线区间向下突破并收在区间外",
+            "突破后1根内反抽原下沿但收盘受阻",
+            "等待反抽结构再次向下触发，不把突破当场追价"
+          ],
+          "data_as_of_ms": 1796180400000,
+          "source": "Binance U本位永续",
+          "stage": "forming",
+          "importance": "👀 提前留意",
+          "proximity": "距关注位约 0.32 ATR，已经较近",
+          "distance_atr": 0.3159372805991224,
+          "missing_confirmation": "等待回踩结束、重新突破关注位并出现跟进",
+          "notify_reason": "形态尚在形成，但价格已进入0.75 ATR关注区",
+          "aligned_timeframes": [
+            "15m",
+            "4h"
+          ],
+          "chart_url": "charts/HYPE-USDT-15m-f979b3774050.png"
+        }
+      ]
+    },
+    {
+      "symbol": "FIGHT-USDT",
+      "display_symbol": "FIGHT",
+      "rank": 8,
+      "last_price": 0.026577,
+      "change_24h_percent": 50.229,
+      "quote_volume_24h": 608127365.673759,
+      "candidates": [
+        {
+          "id": "FIGHT-USDT-1h-b057968ef0c7",
+          "timeframe": "1h",
+          "direction": "long",
+          "score": 88,
+          "setup": "放量启动后首次收敛/旗形候选",
+          "regime": "未分类",
+          "analysis_price": 0.025311,
+          "trigger": 0.028647,
+          "invalidation": 0.024222,
+          "reasons": [
+            "6根启动段位移 3.85 倍基准波幅",
+            "随后3根收敛区仅占启动区间 34%",
+            "收敛区保留了启动位移的 89%",
+            "启动段均量约为此前中位量的 2.06 倍"
+          ],
+          "data_as_of_ms": 1796176800000,
+          "source": "Binance U本位永续",
+          "stage": "waiting_confirmation",
+          "importance": "🔥 重点关注",
+          "proximity": "距关注位约 1.29 ATR",
+          "distance_atr": 1.2912715308689757,
+          "missing_confirmation": "等待突破结构边界和后续跟进，不在形态内部猜方向",
+          "notify_reason": "评分已达 78 分确认层",
+          "aligned_timeframes": [
+            "1h"
+          ],
+          "chart_url": "charts/FIGHT-USDT-1h-b057968ef0c7.png"
+        }
+      ]
+    },
+    {
+      "symbol": "XRP-USDT",
+      "display_symbol": "XRP",
+      "rank": 9,
+      "last_price": 0.9432,
+      "change_24h_percent": -1.277,
+      "quote_volume_24h": 420388379.3564,
+      "candidates": [
+        {
+          "id": "XRP-USDT-15m-0ed2ae1511a4",
+          "timeframe": "15m",
+          "direction": "short",
+          "score": 86,
+          "setup": "低位旗形末端/紧凑下降蓄势候选",
+          "regime": "未分类",
+          "analysis_price": 0.9452,
+          "trigger": 0.9414,
+          "invalidation": 0.9491,
+          "reasons": [
+            "前段下行背景约 4.32ATR，随后形成10根紧凑停顿",
+            "高点推进 0.61ATR，8/9 段未明显上移",
+            "平均重叠 78%、区间宽度 2.48ATR；等待下破"
+          ],
+          "data_as_of_ms": 1796180400000,
+          "source": "Binance U本位永续",
+          "stage": "waiting_confirmation",
+          "importance": "🔥 重点关注",
+          "proximity": "距关注位约 1.09 ATR",
+          "distance_atr": 1.090387374461991,
+          "missing_confirmation": "等待突破结构边界和后续跟进，不在形态内部猜方向",
+          "notify_reason": "评分已达 78 分确认层",
+          "aligned_timeframes": [
+            "15m"
+          ],
+          "chart_url": "charts/XRP-USDT-15m-0ed2ae1511a4.png"
+        },
+        {
+          "id": "XRP-USDT-1h-694bffd10bc0",
+          "timeframe": "1h",
+          "direction": "neutral",
+          "score": 79,
+          "setup": "长期横盘压缩/箱体末端",
+          "regime": "未分类",
+          "analysis_price": 0.9454,
+          "trigger": 0.9638,
+          "invalidation": 0.9205,
+          "reasons": [
+            "连续 60 根K线方向效率仅 0.00",
+            "平均K线重叠率 81%，方向反转占比 56%",
+            "整个箱体高度约 5.5 倍中位K线波幅",
+            "等待箱体任一侧有效突破和跟进，不预判方向"
+          ],
+          "data_as_of_ms": 1796176800000,
+          "source": "Binance U本位永续",
+          "stage": "waiting_confirmation",
+          "importance": "⭐ 较高关注",
+          "proximity": "距关注位约 2.36 ATR",
+          "distance_atr": 2.3559539052496743,
+          "missing_confirmation": "等待任一边界突破，且后续完成K线给出跟进",
+          "notify_reason": "评分已达 78 分确认层",
+          "aligned_timeframes": [
+            "1h",
+            "4h"
+          ],
+          "chart_url": "charts/XRP-USDT-1h-694bffd10bc0.png"
+        },
+        {
+          "id": "XRP-USDT-4h-ae71e4e8c320",
+          "timeframe": "4h",
+          "direction": "neutral",
+          "score": 73,
+          "setup": "长期横盘压缩/箱体末端",
+          "regime": "未分类",
+          "analysis_price": 0.9469,
+          "trigger": 0.9869,
+          "invalidation": 0.8882,
+          "reasons": [
+            "连续 48 根K线方向效率仅 0.00",
+            "平均K线重叠率 76%，方向反转占比 52%",
+            "整个箱体高度约 6.8 倍中位K线波幅",
+            "等待箱体任一侧有效突破和跟进，不预判方向"
+          ],
+          "data_as_of_ms": 1796155200000,
+          "source": "Binance U本位永续",
+          "stage": "forming",
+          "importance": "👀 提前留意",
+          "proximity": "距关注位约 2.52 ATR",
+          "distance_atr": 2.5212732429877094,
+          "missing_confirmation": "等待任一边界突破，且后续完成K线给出跟进",
+          "notify_reason": "形态尚在形成，但价格已进入0.75 ATR关注区",
+          "aligned_timeframes": [
+            "1h",
+            "4h"
+          ],
+          "chart_url": "charts/XRP-USDT-4h-ae71e4e8c320.png"
+        }
+      ]
+    },
+    {
+      "symbol": "1000PEPE-USDT",
+      "display_symbol": "1000PEPE",
+      "rank": 10,
+      "last_price": 0.0034133,
+      "change_24h_percent": -9.017,
+      "quote_volume_24h": 381910058.8093144,
+      "candidates": [
+        {
+          "id": "1000PEPE-USDT-15m-c12b819078e6",
+          "timeframe": "15m",
+          "direction": "short",
+          "score": 90,
+          "setup": "低位旗形末端/紧凑下降蓄势候选",
+          "regime": "未分类",
+          "analysis_price": 0.0034221,
+          "trigger": 0.003421,
+          "invalidation": 0.0034641,
+          "reasons": [
+            "前段下行背景约 5.63ATR，随后形成8根紧凑停顿",
+            "高点推进 1.91ATR，6/7 段未明显上移",
+            "平均重叠 72%、区间宽度 2.68ATR；等待下破"
+          ],
+          "data_as_of_ms": 1796180400000,
+          "source": "Binance U本位永续",
+          "stage": "waiting_confirmation",
+          "importance": "🔥 重点关注",
+          "proximity": "距关注位约 0.05 ATR，已经较近",
+          "distance_atr": 0.051546391752576165,
+          "missing_confirmation": "等待突破结构边界和后续跟进，不在形态内部猜方向",
+          "notify_reason": "评分已达 78 分确认层",
+          "aligned_timeframes": [
+            "15m",
+            "1h"
+          ],
+          "chart_url": "charts/1000PEPE-USDT-15m-c12b819078e6.png"
+        },
+        {
+          "id": "1000PEPE-USDT-1h-6c46a5e8b1dd",
+          "timeframe": "1h",
+          "direction": "short",
+          "score": 90,
+          "setup": "低位旗形末端/紧凑下降蓄势候选",
+          "regime": "未分类",
+          "analysis_price": 0.0034308,
+          "trigger": 0.0034244,
+          "invalidation": 0.0035768,
+          "reasons": [
+            "前段下行背景约 6.13ATR，随后形成10根紧凑停顿",
+            "高点推进 1.81ATR，8/9 段未明显上移",
+            "平均重叠 77%、区间宽度 2.78ATR；等待下破"
+          ],
+          "data_as_of_ms": 1796176800000,
+          "source": "Binance U本位永续",
+          "stage": "waiting_confirmation",
+          "importance": "🔥 重点关注",
+          "proximity": "距关注位约 0.12 ATR，已经较近",
+          "distance_atr": 0.12485368708544121,
+          "missing_confirmation": "等待突破结构边界和后续跟进，不在形态内部猜方向",
+          "notify_reason": "评分已达 78 分确认层",
+          "aligned_timeframes": [
+            "15m",
+            "1h"
+          ],
+          "chart_url": "charts/1000PEPE-USDT-1h-6c46a5e8b1dd.png"
+        },
+        {
+          "id": "1000PEPE-USDT-4h-ff25101295e8",
+          "timeframe": "4h",
+          "direction": "neutral",
+          "score": 76,
+          "setup": "长期横盘压缩/箱体末端",
+          "regime": "未分类",
+          "analysis_price": 0.0034554,
+          "trigger": 0.003869,
+          "invalidation": 0.003243,
+          "reasons": [
+            "连续 60 根K线方向效率仅 0.03",
+            "平均K线重叠率 77%，方向反转占比 45%",
+            "整个箱体高度约 6.2 倍中位K线波幅",
+            "等待箱体任一侧有效突破和跟进，不预判方向"
+          ],
+          "data_as_of_ms": 1796155200000,
+          "source": "Binance U本位永续",
+          "stage": "forming",
+          "importance": "👀 提前留意",
+          "proximity": "距关注位约 1.82 ATR",
+          "distance_atr": 1.816316059517703,
+          "missing_confirmation": "等待任一边界突破，且后续完成K线给出跟进",
+          "notify_reason": "形态尚在形成，但价格已进入0.75 ATR关注区",
+          "aligned_timeframes": [
+            "4h"
+          ],
+          "chart_url": "charts/1000PEPE-USDT-4h-ff25101295e8.png"
+        }
+      ]
+    },
+    {
+      "symbol": "NEAR-USDT",
+      "display_symbol": "NEAR",
+      "rank": 11,
+      "last_price": 3.091,
+      "change_24h_percent": -6.362,
+      "quote_volume_24h": 336601474.475,
+      "candidates": [
+        {
+          "id": "NEAR-USDT-15m-1b213462aec7",
+          "timeframe": "15m",
+          "direction": "short",
+          "score": 90,
+          "setup": "低位旗形末端/紧凑下降蓄势候选",
+          "regime": "未分类",
+          "analysis_price": 3.094,
+          "trigger": 3.09,
+          "invalidation": 3.142,
+          "reasons": [
+            "前段下行背景约 6.31ATR，随后形成12根紧凑停顿",
+            "高点推进 1.03ATR，9/11 段未明显上移",
+            "平均重叠 85%、区间宽度 1.79ATR；等待下破"
+          ],
+          "data_as_of_ms": 1796180400000,
+          "source": "Binance U本位永续",
+          "stage": "waiting_confirmation",
+          "importance": "🔥 重点关注",
+          "proximity": "距关注位约 0.15 ATR，已经较近",
+          "distance_atr": 0.14760147601476056,
+          "missing_confirmation": "等待突破结构边界和后续跟进，不在形态内部猜方向",
+          "notify_reason": "评分已达 78 分确认层",
+          "aligned_timeframes": [
+            "15m",
+            "1h"
+          ],
+          "chart_url": "charts/NEAR-USDT-15m-1b213462aec7.png"
+        },
+        {
+          "id": "NEAR-USDT-4h-34c3a1f88f85",
+          "timeframe": "4h",
+          "direction": "long",
+          "score": 78,
+          "setup": "区间向上突破后的首次回踩候选",
+          "regime": "未分类",
+          "analysis_price": 3.148,
+          "trigger": 3.357,
+          "invalidation": 3.14,
+          "reasons": [
+            "20根K线区间向上突破并收在区间外",
+            "突破后5根内回踩原上沿但收盘守住",
+            "等待回踩结构再次向上触发，不把突破当场追价"
+          ],
+          "data_as_of_ms": 1796155200000,
+          "source": "Binance U本位永续",
+          "stage": "waiting_confirmation",
+          "importance": "⭐ 较高关注",
+          "proximity": "距关注位约 2.02 ATR",
+          "distance_atr": 2.015429122468662,
+          "missing_confirmation": "等待回踩结束、重新突破关注位并出现跟进",
+          "notify_reason": "评分已达 78 分确认层",
+          "aligned_timeframes": [
+            "4h"
+          ],
+          "chart_url": "charts/NEAR-USDT-4h-34c3a1f88f85.png"
+        },
+        {
+          "id": "NEAR-USDT-1h-0aec970f6a98",
+          "timeframe": "1h",
+          "direction": "short",
+          "score": 74,
+          "setup": "区间向下突破后的首次回踩候选",
+          "regime": "未分类",
+          "analysis_price": 3.11,
+          "trigger": 3.095,
+          "invalidation": 3.153,
+          "reasons": [
+            "20根K线区间向下突破并收在区间外",
+            "突破后3根内反抽原下沿但收盘受阻",
+            "等待反抽结构再次向下触发，不把突破当场追价"
+          ],
+          "data_as_of_ms": 1796176800000,
+          "source": "Binance U本位永续",
+          "stage": "forming",
+          "importance": "👀 提前留意",
+          "proximity": "距关注位约 0.28 ATR，已经较近",
+          "distance_atr": 0.2793296089385419,
+          "missing_confirmation": "等待回踩结束、重新突破关注位并出现跟进",
+          "notify_reason": "形态尚在形成，但价格已进入0.75 ATR关注区",
+          "aligned_timeframes": [
+            "15m",
+            "1h"
+          ],
+          "chart_url": "charts/NEAR-USDT-1h-0aec970f6a98.png"
+        }
+      ]
+    },
+    {
+      "symbol": "TRUMP-USDT",
+      "display_symbol": "TRUMP",
+      "rank": 12,
+      "last_price": 0.81,
+      "change_24h_percent": 1.377,
+      "quote_volume_24h": 696043475.73875,
+      "candidates": [
+        {
+          "id": "TRUMP-USDT-1h-5de8956bde0b",
+          "timeframe": "1h",
+          "direction": "short",
+          "score": 94,
+          "setup": "放量启动后首次收敛/旗形候选",
+          "regime": "未分类",
+          "analysis_price": 0.81,
+          "trigger": 0.796,
+          "invalidation": 0.847,
+          "reasons": [
+            "6根启动段位移 8.90 倍基准波幅",
+            "随后5根收敛区仅占启动区间 18%",
+            "收敛区保留了启动位移的 94%",
+            "启动段均量约为此前中位量的 11.40 倍"
+          ],
+          "data_as_of_ms": 1796176800000,
+          "source": "Binance U本位永续",
+          "stage": "waiting_confirmation",
+          "importance": "🔥 重点关注",
+          "proximity": "距关注位约 0.30 ATR，已经较近",
+          "distance_atr": 0.298826040554963,
+          "missing_confirmation": "等待突破结构边界和后续跟进，不在形态内部猜方向",
+          "notify_reason": "评分已达 78 分确认层",
+          "aligned_timeframes": [
+            "15m",
+            "1h",
+            "4h"
+          ],
+          "chart_url": "charts/TRUMP-USDT-1h-5de8956bde0b.png"
+        },
+        {
+          "id": "TRUMP-USDT-15m-3e3fe56ad91f",
+          "timeframe": "15m",
+          "direction": "short",
+          "score": 86,
+          "setup": "低位旗形末端/紧凑下降蓄势候选",
+          "regime": "未分类",
+          "analysis_price": 0.814,
+          "trigger": 0.796,
+          "invalidation": 0.845,
+          "reasons": [
+            "前段下行背景约 2.81ATR，随后形成12根紧凑停顿",
+            "高点推进 1.25ATR，10/11 段未明显上移",
+            "平均重叠 83%、区间宽度 3.06ATR；等待下破"
+          ],
+          "data_as_of_ms": 1796180400000,
+          "source": "Binance U本位永续",
+          "stage": "waiting_confirmation",
+          "importance": "🔥 重点关注",
+          "proximity": "距关注位约 1.20 ATR",
+          "distance_atr": 1.1960132890365405,
+          "missing_confirmation": "等待突破结构边界和后续跟进，不在形态内部猜方向",
+          "notify_reason": "评分已达 78 分确认层",
+          "aligned_timeframes": [
+            "15m",
+            "1h",
+            "4h"
+          ],
+          "chart_url": "charts/TRUMP-USDT-15m-3e3fe56ad91f.png"
+        },
+        {
+          "id": "TRUMP-USDT-4h-cd53420521c2",
+          "timeframe": "4h",
+          "direction": "short",
+          "score": 86,
+          "setup": "区间上沿假突破反转候选",
+          "regime": "未分类",
+          "analysis_price": 0.822,
+          "trigger": 0.812,
+          "invalidation": 1.109,
+          "reasons": [
+            "价格刺破20根K线区间上沿后重新收回区间",
+            "从假突破最高点回落 8.97 倍基准波幅",
+            "这是反转观察，不代表下根K线必然继续下跌"
+          ],
+          "data_as_of_ms": 1796155200000,
+          "source": "Binance U本位永续",
+          "stage": "waiting_confirmation",
+          "importance": "🔥 重点关注",
+          "proximity": "距关注位约 0.17 ATR，已经较近",
+          "distance_atr": 0.16570008285003976,
+          "missing_confirmation": "等待反转方向确认，并保留区间边缘的价格优势",
+          "notify_reason": "评分已达 78 分确认层",
+          "aligned_timeframes": [
+            "15m",
+            "1h",
+            "4h"
+          ],
+          "chart_url": "charts/TRUMP-USDT-4h-cd53420521c2.png"
+        }
+      ]
+    },
+    {
+      "symbol": "EUL-USDT",
+      "display_symbol": "EUL",
+      "rank": 13,
+      "last_price": 1.2274,
+      "change_24h_percent": 22.483,
+      "quote_volume_24h": 242418586.57453,
+      "candidates": [
+        {
+          "id": "EUL-USDT-1h-4656ee6e90e1",
+          "timeframe": "1h",
+          "direction": "neutral",
+          "score": 71,
+          "setup": "长期横盘压缩/箱体末端",
+          "regime": "未分类",
+          "analysis_price": 1.2497,
+          "trigger": 1.3832,
+          "invalidation": 0.9233,
+          "reasons": [
+            "连续 36 根K线方向效率仅 0.07",
+            "平均K线重叠率 79%，方向反转占比 50%",
+            "整个箱体高度约 6.0 倍中位K线波幅",
+            "等待箱体任一侧有效突破和跟进，不预判方向"
+          ],
+          "data_as_of_ms": 1796176800000,
+          "source": "Binance U本位永续",
+          "stage": "forming",
+          "importance": "👀 提前留意",
+          "proximity": "距关注位约 1.74 ATR",
+          "distance_atr": 1.7419102296450932,
+          "missing_confirmation": "等待任一边界突破，且后续完成K线给出跟进",
+          "notify_reason": "形态尚在形成，但价格已进入0.75 ATR关注区",
+          "aligned_timeframes": [
+            "1h"
+          ],
+          "chart_url": "charts/EUL-USDT-1h-4656ee6e90e1.png"
+        }
+      ]
+    },
+    {
+      "symbol": "BTW-USDT",
+      "display_symbol": "BTW",
+      "rank": 14,
+      "last_price": 2.3155,
+      "change_24h_percent": 19.85,
+      "quote_volume_24h": 405319369.1449,
+      "candidates": [
+        {
+          "id": "BTW-USDT-4h-30c82eecf6b4",
+          "timeframe": "4h",
+          "direction": "long",
+          "score": 78,
+          "setup": "区间向上突破后的首次回踩候选",
+          "regime": "未分类",
+          "analysis_price": 2.3279,
+          "trigger": 2.4888,
+          "invalidation": 1.6359,
+          "reasons": [
+            "20根K线区间向上突破并收在区间外",
+            "突破后6根内回踩原上沿但收盘守住",
+            "等待回踩结构再次向上触发，不把突破当场追价"
+          ],
+          "data_as_of_ms": 1796155200000,
+          "source": "Binance U本位永续",
+          "stage": "waiting_confirmation",
+          "importance": "⭐ 较高关注",
+          "proximity": "距关注位约 0.69 ATR，已经较近",
+          "distance_atr": 0.6867997012058472,
+          "missing_confirmation": "等待回踩结束、重新突破关注位并出现跟进",
+          "notify_reason": "评分已达 78 分确认层",
+          "aligned_timeframes": [
+            "4h"
+          ],
+          "chart_url": "charts/BTW-USDT-4h-30c82eecf6b4.png"
+        }
+      ]
+    },
+    {
+      "symbol": "DOGE-USDT",
+      "display_symbol": "DOGE",
+      "rank": 15,
+      "last_price": 0.05879,
+      "change_24h_percent": -2.358,
+      "quote_volume_24h": 237136575.71267,
+      "candidates": [
+        {
+          "id": "DOGE-USDT-15m-7cc5e0228645",
+          "timeframe": "15m",
+          "direction": "neutral",
+          "score": 75,
+          "setup": "长期横盘压缩/箱体末端",
+          "regime": "未分类",
+          "analysis_price": 0.05879,
+          "trigger": 0.05962,
+          "invalidation": 0.05806,
+          "reasons": [
+            "连续 60 根K线方向效率仅 0.07",
+            "平均K线重叠率 81%，方向反转占比 54%",
+            "整个箱体高度约 6.8 倍中位K线波幅",
+            "等待箱体任一侧有效突破和跟进，不预判方向"
+          ],
+          "data_as_of_ms": 1796180400000,
+          "source": "Binance U本位永续",
+          "stage": "forming",
+          "importance": "👀 提前留意",
+          "proximity": "距关注位约 2.62 ATR",
+          "distance_atr": 2.6211849192100662,
+          "missing_confirmation": "等待任一边界突破，且后续完成K线给出跟进",
+          "notify_reason": "形态尚在形成，但价格已进入0.75 ATR关注区",
+          "aligned_timeframes": [
+            "15m",
+            "1h",
+            "4h"
+          ],
+          "chart_url": "charts/DOGE-USDT-15m-7cc5e0228645.png"
+        },
+        {
+          "id": "DOGE-USDT-1h-6504a950d6b1",
+          "timeframe": "1h",
+          "direction": "neutral",
+          "score": 72,
+          "setup": "长期横盘压缩/箱体末端",
+          "regime": "未分类",
+          "analysis_price": 0.05883,
+          "trigger": 0.06081,
+          "invalidation": 0.05711,
+          "reasons": [
+            "连续 48 根K线方向效率仅 0.08",
+            "平均K线重叠率 76%，方向反转占比 54%",
+            "整个箱体高度约 6.4 倍中位K线波幅",
+            "等待箱体任一侧有效突破和跟进，不预判方向"
+          ],
+          "data_as_of_ms": 1796176800000,
+          "source": "Binance U本位永续",
+          "stage": "forming",
+          "importance": "👀 提前留意",
+          "proximity": "距关注位约 3.40 ATR",
+          "distance_atr": 3.39920948616601,
+          "missing_confirmation": "等待任一边界突破，且后续完成K线给出跟进",
+          "notify_reason": "形态尚在形成，但价格已进入0.75 ATR关注区",
+          "aligned_timeframes": [
+            "15m",
+            "1h",
+            "4h"
+          ],
+          "chart_url": "charts/DOGE-USDT-1h-6504a950d6b1.png"
+        },
+        {
+          "id": "DOGE-USDT-4h-91c937cddf41",
+          "timeframe": "4h",
+          "direction": "neutral",
+          "score": 71,
+          "setup": "长期横盘压缩/箱体末端",
+          "regime": "未分类",
+          "analysis_price": 0.0587,
+          "trigger": 0.06081,
+          "invalidation": 0.05528,
+          "reasons": [
+            "连续 36 根K线方向效率仅 0.11",
+            "平均K线重叠率 82%，方向反转占比 59%",
+            "整个箱体高度约 6.0 倍中位K线波幅",
+            "等待箱体任一侧有效突破和跟进，不预判方向"
+          ],
+          "data_as_of_ms": 1796155200000,
+          "source": "Binance U本位永续",
+          "stage": "forming",
+          "importance": "👀 提前留意",
+          "proximity": "距关注位约 1.75 ATR",
+          "distance_atr": 1.748860339825943,
+          "missing_confirmation": "等待任一边界突破，且后续完成K线给出跟进",
+          "notify_reason": "形态尚在形成，但价格已进入0.75 ATR关注区",
+          "aligned_timeframes": [
+            "15m",
+            "1h",
+            "4h"
+          ],
+          "chart_url": "charts/DOGE-USDT-4h-91c937cddf41.png"
+        }
+      ]
+    },
+    {
+      "symbol": "BNB-USDT",
+      "display_symbol": "BNB",
+      "rank": 16,
+      "last_price": 564.95,
+      "change_24h_percent": 0.122,
+      "quote_volume_24h": 229804798.565,
+      "candidates": [
+        {
+          "id": "BNB-USDT-1h-f6c81ec419a9",
+          "timeframe": "1h",
+          "direction": "long",
+          "score": 82,
+          "setup": "高位旗形末端/紧凑上升蓄势候选",
+          "regime": "未分类",
+          "analysis_price": 566.9,
+          "trigger": 573.0,
+          "invalidation": 560.27,
+          "reasons": [
+            "前段上行背景约 2.23ATR，随后形成10根紧凑停顿",
+            "低点推进 0.75ATR，8/9 段未明显下移",
+            "平均重叠 95%、区间宽度 3.39ATR；等待上破"
+          ],
+          "data_as_of_ms": 1796176800000,
+          "source": "Binance U本位永续",
+          "stage": "waiting_confirmation",
+          "importance": "⭐ 较高关注",
+          "proximity": "距关注位约 1.41 ATR",
+          "distance_atr": 1.4115469165798955,
+          "missing_confirmation": "等待突破结构边界和后续跟进，不在形态内部猜方向",
+          "notify_reason": "评分已达 78 分确认层",
+          "aligned_timeframes": [
+            "1h",
+            "4h"
+          ],
+          "chart_url": "charts/BNB-USDT-1h-f6c81ec419a9.png"
+        },
+        {
+          "id": "BNB-USDT-4h-15c79e339f39",
+          "timeframe": "4h",
+          "direction": "long",
+          "score": 78,
+          "setup": "区间向上突破后的首次回踩候选",
+          "regime": "未分类",
+          "analysis_price": 566.15,
+          "trigger": 573.0,
+          "invalidation": 557.29,
+          "reasons": [
+            "20根K线区间向上突破并收在区间外",
+            "突破后5根内回踩原上沿但收盘守住",
+            "等待回踩结构再次向上触发，不把突破当场追价"
+          ],
+          "data_as_of_ms": 1796155200000,
+          "source": "Binance U本位永续",
+          "stage": "waiting_confirmation",
+          "importance": "⭐ 较高关注",
+          "proximity": "距关注位约 0.82 ATR",
+          "distance_atr": 0.8247050325066222,
+          "missing_confirmation": "等待回踩结束、重新突破关注位并出现跟进",
+          "notify_reason": "评分已达 78 分确认层",
+          "aligned_timeframes": [
+            "1h",
+            "4h"
+          ],
+          "chart_url": "charts/BNB-USDT-4h-15c79e339f39.png"
+        },
+        {
+          "id": "BNB-USDT-15m-baca613db751",
+          "timeframe": "15m",
+          "direction": "neutral",
+          "score": 71,
+          "setup": "长期横盘压缩/箱体末端",
+          "regime": "未分类",
+          "analysis_price": 565.53,
+          "trigger": 573.0,
+          "invalidation": 559.68,
+          "reasons": [
+            "连续 48 根K线方向效率仅 0.05",
+            "平均K线重叠率 72%，方向反转占比 57%",
+            "整个箱体高度约 7.0 倍中位K线波幅",
+            "等待箱体任一侧有效突破和跟进，不预判方向"
+          ],
+          "data_as_of_ms": 1796180400000,
+          "source": "Binance U本位永续",
+          "stage": "forming",
+          "importance": "👀 提前留意",
+          "proximity": "距关注位约 2.54 ATR",
+          "distance_atr": 2.5390625000000013,
+          "missing_confirmation": "等待任一边界突破，且后续完成K线给出跟进",
+          "notify_reason": "形态尚在形成，但价格已进入0.75 ATR关注区",
+          "aligned_timeframes": [
+            "15m"
+          ],
+          "chart_url": "charts/BNB-USDT-15m-baca613db751.png"
+        }
+      ]
+    },
+    {
+      "symbol": "VANA-USDT",
+      "display_symbol": "VANA",
+      "rank": 17,
+      "last_price": 0.7341,
+      "change_24h_percent": 20.542,
+      "quote_volume_24h": 202964729.231941,
+      "candidates": [
+        {
+          "id": "VANA-USDT-4h-408b7517348e",
+          "timeframe": "4h",
+          "direction": "short",
+          "score": 86,
+          "setup": "区间上沿假突破反转候选",
+          "regime": "未分类",
+          "analysis_price": 0.7288,
+          "trigger": 0.7257,
+          "invalidation": 0.9082,
+          "reasons": [
+            "价格刺破20根K线区间上沿后重新收回区间",
+            "从假突破最高点回落 9.02 倍基准波幅",
+            "这是反转观察，不代表下根K线必然继续下跌"
+          ],
+          "data_as_of_ms": 1796155200000,
+          "source": "Binance U本位永续",
+          "stage": "waiting_confirmation",
+          "importance": "🔥 重点关注",
+          "proximity": "距关注位约 0.05 ATR，已经较近",
+          "distance_atr": 0.051761562865252825,
+          "missing_confirmation": "等待反转方向确认，并保留区间边缘的价格优势",
+          "notify_reason": "评分已达 78 分确认层",
+          "aligned_timeframes": [
+            "4h"
+          ],
+          "chart_url": "charts/VANA-USDT-4h-408b7517348e.png"
+        },
+        {
+          "id": "VANA-USDT-15m-050256702456",
+          "timeframe": "15m",
+          "direction": "neutral",
+          "score": 72,
+          "setup": "长期横盘压缩/箱体末端",
+          "regime": "未分类",
+          "analysis_price": 0.714,
+          "trigger": 0.7619,
+          "invalidation": 0.6911,
+          "reasons": [
+            "连续 48 根K线方向效率仅 0.08",
+            "平均K线重叠率 81%，方向反转占比 43%",
+            "整个箱体高度约 6.8 倍中位K线波幅",
+            "等待箱体任一侧有效突破和跟进，不预判方向"
+          ],
+          "data_as_of_ms": 1796180400000,
+          "source": "Binance U本位永续",
+          "stage": "forming",
+          "importance": "👀 提前留意",
+          "proximity": "距关注位约 1.94 ATR",
+          "distance_atr": 1.940677966101691,
+          "missing_confirmation": "等待任一边界突破，且后续完成K线给出跟进",
+          "notify_reason": "形态尚在形成，但价格已进入0.75 ATR关注区",
+          "aligned_timeframes": [
+            "15m"
+          ],
+          "chart_url": "charts/VANA-USDT-15m-050256702456.png"
+        }
+      ]
+    },
+    {
+      "symbol": "WLFI-USDT",
+      "display_symbol": "WLFI",
+      "rank": 18,
+      "last_price": 0.01493,
+      "change_24h_percent": 0.0,
+      "quote_volume_24h": 194121944.88332,
+      "candidates": [
+        {
+          "id": "WLFI-USDT-15m-a152a8b2f2b4",
+          "timeframe": "15m",
+          "direction": "neutral",
+          "score": 71,
+          "setup": "长期横盘压缩/箱体末端",
+          "regime": "未分类",
+          "analysis_price": 0.01466,
+          "trigger": 0.01527,
+          "invalidation": 0.01404,
+          "reasons": [
+            "连续 36 根K线方向效率仅 0.06",
+            "平均K线重叠率 74%，方向反转占比 61%",
+            "整个箱体高度约 4.7 倍中位K线波幅",
+            "等待箱体任一侧有效突破和跟进，不预判方向"
+          ],
+          "data_as_of_ms": 1796180400000,
+          "source": "Binance U本位永续",
+          "stage": "forming",
+          "importance": "👀 提前留意",
+          "proximity": "距关注位约 1.82 ATR",
+          "distance_atr": 1.8208955223880636,
+          "missing_confirmation": "等待任一边界突破，且后续完成K线给出跟进",
+          "notify_reason": "形态尚在形成，但价格已进入0.75 ATR关注区",
+          "aligned_timeframes": [
+            "15m"
+          ],
+          "chart_url": "charts/WLFI-USDT-15m-a152a8b2f2b4.png"
+        }
+      ]
+    },
+    {
+      "symbol": "ENA-USDT",
+      "display_symbol": "ENA",
+      "rank": 19,
+      "last_price": 0.10463,
+      "change_24h_percent": -2.86,
+      "quote_volume_24h": 160693413.06275,
+      "candidates": [
+        {
+          "id": "ENA-USDT-1h-48ec64638c82",
+          "timeframe": "1h",
+          "direction": "short",
+          "score": 82,
+          "setup": "低位旗形末端/紧凑下降蓄势候选",
+          "regime": "未分类",
+          "analysis_price": 0.1049,
+          "trigger": 0.10405,
+          "invalidation": 0.10829,
+          "reasons": [
+            "前段下行背景约 2.02ATR，随后形成6根紧凑停顿",
+            "高点推进 1.40ATR，4/5 段未明显上移",
+            "平均重叠 71%、区间宽度 2.15ATR；等待下破"
+          ],
+          "data_as_of_ms": 1796176800000,
+          "source": "Binance U本位永续",
+          "stage": "waiting_confirmation",
+          "importance": "⭐ 较高关注",
+          "proximity": "距关注位约 0.46 ATR，已经较近",
+          "distance_atr": 0.45588629659425556,
+          "missing_confirmation": "等待突破结构边界和后续跟进，不在形态内部猜方向",
+          "notify_reason": "评分已达 78 分确认层",
+          "aligned_timeframes": [
+            "1h",
+            "4h"
+          ],
+          "chart_url": "charts/ENA-USDT-1h-48ec64638c82.png"
+        },
+        {
+          "id": "ENA-USDT-4h-4041833aa7d3",
+          "timeframe": "4h",
+          "direction": "short",
+          "score": 81,
+          "setup": "区间上沿假突破反转候选",
+          "regime": "未分类",
+          "analysis_price": 0.10528,
+          "trigger": 0.10405,
+          "invalidation": 0.1111,
+          "reasons": [
+            "价格刺破20根K线区间上沿后重新收回区间",
+            "从假突破最高点回落 1.92 倍基准波幅",
+            "这是反转观察，不代表下根K线必然继续下跌"
+          ],
+          "data_as_of_ms": 1796155200000,
+          "source": "Binance U本位永续",
+          "stage": "waiting_confirmation",
+          "importance": "⭐ 较高关注",
+          "proximity": "距关注位约 0.35 ATR，已经较近",
+          "distance_atr": 0.34868887313961583,
+          "missing_confirmation": "等待反转方向确认，并保留区间边缘的价格优势",
+          "notify_reason": "评分已达 78 分确认层",
+          "aligned_timeframes": [
+            "1h",
+            "4h"
+          ],
+          "chart_url": "charts/ENA-USDT-4h-4041833aa7d3.png"
+        }
+      ]
+    },
+    {
+      "symbol": "SUI-USDT",
+      "display_symbol": "SUI",
+      "rank": 20,
+      "last_price": 0.6635,
+      "change_24h_percent": -2.827,
+      "quote_volume_24h": 107572083.30957,
+      "candidates": [
+        {
+          "id": "SUI-USDT-4h-62f49c0ff733",
+          "timeframe": "4h",
+          "direction": "short",
+          "score": 82,
+          "setup": "区间上沿假突破反转候选",
+          "regime": "未分类",
+          "analysis_price": 0.6676,
+          "trigger": 0.6651,
+          "invalidation": 0.6901,
+          "reasons": [
+            "价格刺破20根K线区间上沿后重新收回区间",
+            "从假突破最高点回落 1.96 倍基准波幅",
+            "这是反转观察，不代表下根K线必然继续下跌"
+          ],
+          "data_as_of_ms": 1796155200000,
+          "source": "Binance U本位永续",
+          "stage": "waiting_confirmation",
+          "importance": "⭐ 较高关注",
+          "proximity": "距关注位约 0.18 ATR，已经较近",
+          "distance_atr": 0.17525411847178035,
+          "missing_confirmation": "等待反转方向确认，并保留区间边缘的价格优势",
+          "notify_reason": "评分已达 78 分确认层",
+          "aligned_timeframes": [
+            "4h"
+          ],
+          "chart_url": "charts/SUI-USDT-4h-62f49c0ff733.png"
+        },
+        {
+          "id": "SUI-USDT-1h-97928d9df9fa",
+          "timeframe": "1h",
+          "direction": "neutral",
+          "score": 77,
+          "setup": "长期横盘压缩/箱体末端",
+          "regime": "未分类",
+          "analysis_price": 0.6661,
+          "trigger": 0.6901,
+          "invalidation": 0.6386,
+          "reasons": [
+            "连续 60 根K线方向效率仅 0.02",
+            "平均K线重叠率 78%，方向反转占比 59%",
+            "整个箱体高度约 7.1 倍中位K线波幅",
+            "等待箱体任一侧有效突破和跟进，不预判方向"
+          ],
+          "data_as_of_ms": 1796176800000,
+          "source": "Binance U本位永续",
+          "stage": "forming",
+          "importance": "👀 提前留意",
+          "proximity": "距关注位约 3.50 ATR",
+          "distance_atr": 3.4959941733430426,
+          "missing_confirmation": "等待任一边界突破，且后续完成K线给出跟进",
+          "notify_reason": "形态尚在形成，但价格已进入0.75 ATR关注区",
+          "aligned_timeframes": [
+            "1h"
+          ],
+          "chart_url": "charts/SUI-USDT-1h-97928d9df9fa.png"
+        }
+      ]
+    },
+    {
+      "symbol": "ADA-USDT",
+      "display_symbol": "ADA",
+      "rank": 21,
+      "last_price": 0.147,
+      "change_24h_percent": -2.713,
+      "quote_volume_24h": 99544274.21,
+      "candidates": [
+        {
+          "id": "ADA-USDT-15m-3adcd99a1076",
+          "timeframe": "15m",
+          "direction": "short",
+          "score": 88,
+          "setup": "低位旗形末端/紧凑下降蓄势候选",
+          "regime": "未分类",
+          "analysis_price": 0.1471,
+          "trigger": 0.1466,
+          "invalidation": 0.1485,
+          "reasons": [
+            "前段下行背景约 4.57ATR，随后形成12根紧凑停顿",
+            "高点推进 1.43ATR，9/11 段未明显上移",
+            "平均重叠 78%、区间宽度 2.71ATR；等待下破"
+          ],
+          "data_as_of_ms": 1796180400000,
+          "source": "Binance U本位永续",
+          "stage": "waiting_confirmation",
+          "importance": "🔥 重点关注",
+          "proximity": "距关注位约 0.65 ATR，已经较近",
+          "distance_atr": 0.64935064935065,
+          "missing_confirmation": "等待突破结构边界和后续跟进，不在形态内部猜方向",
+          "notify_reason": "评分已达 78 分确认层",
+          "aligned_timeframes": [
+            "15m"
+          ],
+          "chart_url": "charts/ADA-USDT-15m-3adcd99a1076.png"
+        },
+        {
+          "id": "ADA-USDT-1h-7e869459327e",
+          "timeframe": "1h",
+          "direction": "neutral",
+          "score": 75,
+          "setup": "长期横盘压缩/箱体末端",
+          "regime": "未分类",
+          "analysis_price": 0.1473,
+          "trigger": 0.1525,
+          "invalidation": 0.1407,
+          "reasons": [
+            "连续 60 根K线方向效率仅 0.05",
+            "平均K线重叠率 79%，方向反转占比 55%",
+            "整个箱体高度约 7.9 倍中位K线波幅",
+            "等待箱体任一侧有效突破和跟进，不预判方向"
+          ],
+          "data_as_of_ms": 1796176800000,
+          "source": "Binance U本位永续",
+          "stage": "forming",
+          "importance": "👀 提前留意",
+          "proximity": "距关注位约 3.32 ATR",
+          "distance_atr": 3.3226837060702947,
+          "missing_confirmation": "等待任一边界突破，且后续完成K线给出跟进",
+          "notify_reason": "形态尚在形成，但价格已进入0.75 ATR关注区",
+          "aligned_timeframes": [
+            "1h",
+            "4h"
+          ],
+          "chart_url": "charts/ADA-USDT-1h-7e869459327e.png"
+        },
+        {
+          "id": "ADA-USDT-4h-86f4e5a7d2c9",
+          "timeframe": "4h",
+          "direction": "neutral",
+          "score": 74,
+          "setup": "长期横盘压缩/箱体末端",
+          "regime": "未分类",
+          "analysis_price": 0.1483,
+          "trigger": 0.1564,
+          "invalidation": 0.1354,
+          "reasons": [
+            "连续 60 根K线方向效率仅 0.07",
+            "平均K线重叠率 77%，方向反转占比 59%",
+            "整个箱体高度约 7.0 倍中位K线波幅",
+            "等待箱体任一侧有效突破和跟进，不预判方向"
+          ],
+          "data_as_of_ms": 1796155200000,
+          "source": "Binance U本位永续",
+          "stage": "forming",
+          "importance": "👀 提前留意",
+          "proximity": "距关注位约 2.57 ATR",
+          "distance_atr": 2.5714285714285756,
+          "missing_confirmation": "等待任一边界突破，且后续完成K线给出跟进",
+          "notify_reason": "形态尚在形成，但价格已进入0.75 ATR关注区",
+          "aligned_timeframes": [
+            "1h",
+            "4h"
+          ],
+          "chart_url": "charts/ADA-USDT-4h-86f4e5a7d2c9.png"
+        }
+      ]
+    },
+    {
+      "symbol": "UNI-USDT",
+      "display_symbol": "UNI",
+      "rank": 22,
+      "last_price": 4.774,
+      "change_24h_percent": -3.36,
+      "quote_volume_24h": 103223741.606,
+      "candidates": [
+        {
+          "id": "UNI-USDT-1h-d661786a3bbc",
+          "timeframe": "1h",
+          "direction": "short",
+          "score": 84,
+          "setup": "低位旗形末端/紧凑下降蓄势候选",
+          "regime": "未分类",
+          "analysis_price": 4.8,
+          "trigger": 4.769,
+          "invalidation": 4.948,
+          "reasons": [
+            "前段下行背景约 2.06ATR，随后形成6根紧凑停顿",
+            "高点推进 1.97ATR，5/5 段未明显上移",
+            "平均重叠 76%、区间宽度 2.75ATR；等待下破"
+          ],
+          "data_as_of_ms": 1796176800000,
+          "source": "Binance U本位永续",
+          "stage": "waiting_confirmation",
+          "importance": "⭐ 较高关注",
+          "proximity": "距关注位约 0.49 ATR，已经较近",
+          "distance_atr": 0.49481245011970737,
+          "missing_confirmation": "等待突破结构边界和后续跟进，不在形态内部猜方向",
+          "notify_reason": "评分已达 78 分确认层",
+          "aligned_timeframes": [
+            "1h"
+          ],
+          "chart_url": "charts/UNI-USDT-1h-d661786a3bbc.png"
+        },
+        {
+          "id": "UNI-USDT-4h-0e6fe24cd465",
+          "timeframe": "4h",
+          "direction": "neutral",
+          "score": 76,
+          "setup": "长期横盘压缩/箱体末端",
+          "regime": "未分类",
+          "analysis_price": 4.81,
+          "trigger": 5.021,
+          "invalidation": 4.361,
+          "reasons": [
+            "连续 48 根K线方向效率仅 0.01",
+            "平均K线重叠率 79%，方向反转占比 53%",
+            "整个箱体高度约 5.3 倍中位K线波幅",
+            "等待箱体任一侧有效突破和跟进，不预判方向"
+          ],
+          "data_as_of_ms": 1796155200000,
+          "source": "Binance U本位永续",
+          "stage": "forming",
+          "importance": "👀 提前留意",
+          "proximity": "距关注位约 1.63 ATR",
+          "distance_atr": 1.6293436293436294,
+          "missing_confirmation": "等待任一边界突破，且后续完成K线给出跟进",
+          "notify_reason": "形态尚在形成，但价格已进入0.75 ATR关注区",
+          "aligned_timeframes": [
+            "4h"
+          ],
+          "chart_url": "charts/UNI-USDT-4h-0e6fe24cd465.png"
+        }
+      ]
+    },
+    {
+      "symbol": "LINK-USDT",
+      "display_symbol": "LINK",
+      "rank": 23,
+      "last_price": 8.905,
+      "change_24h_percent": -5.507,
+      "quote_volume_24h": 103435881.778,
+      "candidates": [
+        {
+          "id": "LINK-USDT-1h-2286b09eda01",
+          "timeframe": "1h",
+          "direction": "short",
+          "score": 78,
+          "setup": "区间向下突破后的首次回踩候选",
+          "regime": "未分类",
+          "analysis_price": 8.925,
+          "trigger": 8.847,
+          "invalidation": 9.055,
+          "reasons": [
+            "20根K线区间向下突破并收在区间外",
+            "突破后5根内反抽原下沿但收盘受阻",
+            "等待反抽结构再次向下触发，不把突破当场追价"
+          ],
+          "data_as_of_ms": 1796176800000,
+          "source": "Binance U本位永续",
+          "stage": "waiting_confirmation",
+          "importance": "⭐ 较高关注",
+          "proximity": "距关注位约 0.90 ATR",
+          "distance_atr": 0.9017341040462562,
+          "missing_confirmation": "等待回踩结束、重新突破关注位并出现跟进",
+          "notify_reason": "评分已达 78 分确认层",
+          "aligned_timeframes": [
+            "1h"
+          ],
+          "chart_url": "charts/LINK-USDT-1h-2286b09eda01.png"
+        },
+        {
+          "id": "LINK-USDT-4h-c773a86eff8f",
+          "timeframe": "4h",
+          "direction": "neutral",
+          "score": 75,
+          "setup": "长期横盘压缩/箱体末端",
+          "regime": "未分类",
+          "analysis_price": 8.907,
+          "trigger": 9.713,
+          "invalidation": 8.456,
+          "reasons": [
+            "连续 60 根K线方向效率仅 0.07",
+            "平均K线重叠率 79%，方向反转占比 47%",
+            "整个箱体高度约 7.2 倍中位K线波幅",
+            "等待箱体任一侧有效突破和跟进，不预判方向"
+          ],
+          "data_as_of_ms": 1796155200000,
+          "source": "Binance U本位永续",
+          "stage": "forming",
+          "importance": "👀 提前留意",
+          "proximity": "距关注位约 2.27 ATR",
+          "distance_atr": 2.268611670020123,
+          "missing_confirmation": "等待任一边界突破，且后续完成K线给出跟进",
+          "notify_reason": "形态尚在形成，但价格已进入0.75 ATR关注区",
+          "aligned_timeframes": [
+            "4h"
+          ],
+          "chart_url": "charts/LINK-USDT-4h-c773a86eff8f.png"
+        }
+      ]
+    },
+    {
+      "symbol": "BLESS-USDT",
+      "display_symbol": "BLESS",
+      "rank": 24,
+      "last_price": 0.015992,
+      "change_24h_percent": 1.562,
+      "quote_volume_24h": 52308023.891344,
+      "candidates": [
+        {
+          "id": "BLESS-USDT-15m-85ccc2229eba",
+          "timeframe": "15m",
+          "direction": "short",
+          "score": 83,
+          "setup": "低位旗形末端/紧凑下降蓄势候选",
+          "regime": "未分类",
+          "analysis_price": 0.015406,
+          "trigger": 0.015146,
+          "invalidation": 0.015698,
+          "reasons": [
+            "前段下行背景约 2.06ATR，随后形成12根紧凑停顿",
+            "高点推进 1.08ATR，10/11 段未明显上移",
+            "平均重叠 88%、区间宽度 2.51ATR；等待下破"
+          ],
+          "data_as_of_ms": 1796180400000,
+          "source": "Binance U本位永续",
+          "stage": "waiting_confirmation",
+          "importance": "⭐ 较高关注",
+          "proximity": "距关注位约 1.20 ATR",
+          "distance_atr": 1.204819277108434,
+          "missing_confirmation": "等待突破结构边界和后续跟进，不在形态内部猜方向",
+          "notify_reason": "评分已达 78 分确认层",
+          "aligned_timeframes": [
+            "15m"
+          ],
+          "chart_url": "charts/BLESS-USDT-15m-85ccc2229eba.png"
+        },
+        {
+          "id": "BLESS-USDT-4h-10bba1d8df2c",
+          "timeframe": "4h",
+          "direction": "neutral",
+          "score": 78,
+          "setup": "长期横盘压缩/箱体末端",
+          "regime": "未分类",
+          "analysis_price": 0.015694,
+          "trigger": 0.020746,
+          "invalidation": 0.012128,
+          "reasons": [
+            "连续 60 根K线方向效率仅 0.05",
+            "平均K线重叠率 80%，方向反转占比 60%",
+            "整个箱体高度约 5.1 倍中位K线波幅",
+            "等待箱体任一侧有效突破和跟进，不预判方向"
+          ],
+          "data_as_of_ms": 1796155200000,
+          "source": "Binance U本位永续",
+          "stage": "waiting_confirmation",
+          "importance": "⭐ 较高关注",
+          "proximity": "距关注位约 2.47 ATR",
+          "distance_atr": 2.468503391942406,
+          "missing_confirmation": "等待任一边界突破，且后续完成K线给出跟进",
+          "notify_reason": "评分已达 78 分确认层",
+          "aligned_timeframes": [
+            "4h"
+          ],
+          "chart_url": "charts/BLESS-USDT-4h-10bba1d8df2c.png"
+        }
+      ]
+    },
+    {
+      "symbol": "WLD-USDT",
+      "display_symbol": "WLD",
+      "rank": 25,
+      "last_price": 0.2411,
+      "change_24h_percent": -4.173,
+      "quote_volume_24h": 85235562.1363,
+      "candidates": [
+        {
+          "id": "WLD-USDT-1h-ca1a4d2deb8c",
+          "timeframe": "1h",
+          "direction": "short",
+          "score": 86,
+          "setup": "低位旗形末端/紧凑下降蓄势候选",
+          "regime": "未分类",
+          "analysis_price": 0.2419,
+          "trigger": 0.2398,
+          "invalidation": 0.2486,
+          "reasons": [
+            "前段下行背景约 2.61ATR，随后形成6根紧凑停顿",
+            "高点推进 1.86ATR，5/5 段未明显上移",
+            "平均重叠 81%、区间宽度 3.14ATR；等待下破"
+          ],
+          "data_as_of_ms": 1796176800000,
+          "source": "Binance U本位永续",
+          "stage": "waiting_confirmation",
+          "importance": "🔥 重点关注",
+          "proximity": "距关注位约 0.65 ATR，已经较近",
+          "distance_atr": 0.6481481481481454,
+          "missing_confirmation": "等待突破结构边界和后续跟进，不在形态内部猜方向",
+          "notify_reason": "评分已达 78 分确认层",
+          "aligned_timeframes": [
+            "1h"
+          ],
+          "chart_url": "charts/WLD-USDT-1h-ca1a4d2deb8c.png"
+        },
+        {
+          "id": "WLD-USDT-4h-3fb40c08d2ac",
+          "timeframe": "4h",
+          "direction": "neutral",
+          "score": 74,
+          "setup": "长期横盘压缩/箱体末端",
+          "regime": "未分类",
+          "analysis_price": 0.2429,
+          "trigger": 0.2598,
+          "invalidation": 0.2218,
+          "reasons": [
+            "连续 60 根K线方向效率仅 0.09",
+            "平均K线重叠率 76%，方向反转占比 54%",
+            "整个箱体高度约 6.4 倍中位K线波幅",
+            "等待箱体任一侧有效突破和跟进，不预判方向"
+          ],
+          "data_as_of_ms": 1796155200000,
+          "source": "Binance U本位永续",
+          "stage": "forming",
+          "importance": "👀 提前留意",
+          "proximity": "距关注位约 2.74 ATR",
+          "distance_atr": 2.736842105263153,
+          "missing_confirmation": "等待任一边界突破，且后续完成K线给出跟进",
+          "notify_reason": "形态尚在形成，但价格已进入0.75 ATR关注区",
+          "aligned_timeframes": [
+            "4h"
+          ],
+          "chart_url": "charts/WLD-USDT-4h-3fb40c08d2ac.png"
+        }
+      ]
+    },
+    {
+      "symbol": "LIT-USDT",
+      "display_symbol": "LIT",
+      "rank": 26,
+      "last_price": 2.846,
+      "change_24h_percent": -1.997,
+      "quote_volume_24h": 44990304.94337,
+      "candidates": [
+        {
+          "id": "LIT-USDT-4h-1ad3f0cefb8f",
+          "timeframe": "4h",
+          "direction": "long",
+          "score": 85,
+          "setup": "高位旗形末端/紧凑上升蓄势候选",
+          "regime": "未分类",
+          "analysis_price": 2.8716,
+          "trigger": 3.0447,
+          "invalidation": 2.7764,
+          "reasons": [
+            "前段上行背景约 3.46ATR，随后形成10根紧凑停顿",
+            "低点推进 0.63ATR，8/9 段未明显下移",
+            "平均重叠 83%、区间宽度 2.97ATR；等待上破"
+          ],
+          "data_as_of_ms": 1796155200000,
+          "source": "Binance U本位永续",
+          "stage": "waiting_confirmation",
+          "importance": "🔥 重点关注",
+          "proximity": "距关注位约 1.58 ATR",
+          "distance_atr": 1.5849471226479899,
+          "missing_confirmation": "等待突破结构边界和后续跟进，不在形态内部猜方向",
+          "notify_reason": "评分已达 78 分确认层",
+          "aligned_timeframes": [
+            "4h"
+          ],
+          "chart_url": "charts/LIT-USDT-4h-1ad3f0cefb8f.png"
+        },
+        {
+          "id": "LIT-USDT-15m-684474ce0190",
+          "timeframe": "15m",
+          "direction": "short",
+          "score": 83,
+          "setup": "低位旗形末端/紧凑下降蓄势候选",
+          "regime": "未分类",
+          "analysis_price": 2.8567,
+          "trigger": 2.8485,
+          "invalidation": 2.8972,
+          "reasons": [
+            "前段下行背景约 3.53ATR，随后形成12根紧凑停顿",
+            "高点推进 0.81ATR，9/11 段未明显上移",
+            "平均重叠 74%、区间宽度 1.73ATR；等待下破"
+          ],
+          "data_as_of_ms": 1796180400000,
+          "source": "Binance U本位永续",
+          "stage": "waiting_confirmation",
+          "importance": "⭐ 较高关注",
+          "proximity": "距关注位约 0.32 ATR，已经较近",
+          "distance_atr": 0.3214425715405716,
+          "missing_confirmation": "等待突破结构边界和后续跟进，不在形态内部猜方向",
+          "notify_reason": "评分已达 78 分确认层",
+          "aligned_timeframes": [
+            "15m"
+          ],
+          "chart_url": "charts/LIT-USDT-15m-684474ce0190.png"
+        },
+        {
+          "id": "LIT-USDT-1h-d9d683968fe7",
+          "timeframe": "1h",
+          "direction": "neutral",
+          "score": 79,
+          "setup": "长期横盘压缩/箱体末端",
+          "regime": "未分类",
+          "analysis_price": 2.8664,
+          "trigger": 3.0447,
+          "invalidation": 2.7595,
+          "reasons": [
+            "连续 60 根K线方向效率仅 0.02",
+            "平均K线重叠率 79%，方向反转占比 62%",
+            "整个箱体高度约 5.2 倍中位K线波幅",
+            "等待箱体任一侧有效突破和跟进，不预判方向"
+          ],
+          "data_as_of_ms": 1796176800000,
+          "source": "Binance U本位永续",
+          "stage": "waiting_confirmation",
+          "importance": "⭐ 较高关注",
+          "proximity": "距关注位约 2.02 ATR",
+          "distance_atr": 2.0213671173300547,
+          "missing_confirmation": "等待任一边界突破，且后续完成K线给出跟进",
+          "notify_reason": "评分已达 78 分确认层",
+          "aligned_timeframes": [
+            "1h"
+          ],
+          "chart_url": "charts/LIT-USDT-1h-d9d683968fe7.png"
+        }
+      ]
+    },
+    {
+      "symbol": "PUMP-USDT",
+      "display_symbol": "PUMP",
+      "rank": 27,
+      "last_price": 0.002877,
+      "change_24h_percent": -3.294,
+      "quote_volume_24h": 68833879.73369,
+      "candidates": [
+        {
+          "id": "PUMP-USDT-4h-844ee1599033",
+          "timeframe": "4h",
+          "direction": "long",
+          "score": 92,
+          "setup": "放量启动后首次收敛/旗形候选",
+          "regime": "未分类",
+          "analysis_price": 0.002886,
+          "trigger": 0.003003,
+          "invalidation": 0.002859,
+          "reasons": [
+            "3根启动段位移 4.92 倍基准波幅",
+            "随后4根收敛区仅占启动区间 37%",
+            "收敛区保留了启动位移的 76%",
+            "启动段均量约为此前中位量的 2.20 倍"
+          ],
+          "data_as_of_ms": 1796155200000,
+          "source": "Binance U本位永续",
+          "stage": "waiting_confirmation",
+          "importance": "🔥 重点关注",
+          "proximity": "距关注位约 1.17 ATR",
+          "distance_atr": 1.1723446893787561,
+          "missing_confirmation": "等待突破结构边界和后续跟进，不在形态内部猜方向",
+          "notify_reason": "评分已达 78 分确认层",
+          "aligned_timeframes": [
+            "4h"
+          ],
+          "chart_url": "charts/PUMP-USDT-4h-844ee1599033.png"
+        },
+        {
+          "id": "PUMP-USDT-15m-696078a03ffb",
+          "timeframe": "15m",
+          "direction": "neutral",
+          "score": 73,
+          "setup": "长期横盘压缩/箱体末端",
+          "regime": "未分类",
+          "analysis_price": 0.002887,
+          "trigger": 0.003003,
+          "invalidation": 0.002859,
+          "reasons": [
+            "连续 48 根K线方向效率仅 0.05",
+            "平均K线重叠率 78%，方向反转占比 53%",
+            "整个箱体高度约 6.9 倍中位K线波幅",
+            "等待箱体任一侧有效突破和跟进，不预判方向"
+          ],
+          "data_as_of_ms": 1796180400000,
+          "source": "Binance U本位永续",
+          "stage": "forming",
+          "importance": "👀 提前留意",
+          "proximity": "距关注位约 1.42 ATR",
+          "distance_atr": 1.4213197969543074,
+          "missing_confirmation": "等待任一边界突破，且后续完成K线给出跟进",
+          "notify_reason": "形态尚在形成，但价格已进入0.75 ATR关注区",
+          "aligned_timeframes": [
+            "15m"
+          ],
+          "chart_url": "charts/PUMP-USDT-15m-696078a03ffb.png"
+        }
+      ]
+    },
+    {
+      "symbol": "AGT-USDT",
+      "display_symbol": "AGT",
+      "rank": 28,
+      "last_price": 0.0188,
+      "change_24h_percent": -13.324,
+      "quote_volume_24h": 86485688.644963,
+      "candidates": [
+        {
+          "id": "AGT-USDT-15m-f0912cf02f39",
+          "timeframe": "15m",
+          "direction": "long",
+          "score": 78,
+          "setup": "区间向上突破后的首次回踩候选",
+          "regime": "未分类",
+          "analysis_price": 0.01681,
+          "trigger": 0.01838,
+          "invalidation": 0.01503,
+          "reasons": [
+            "20根K线区间向上突破并收在区间外",
+            "突破后2根内回踩原上沿但收盘守住",
+            "等待回踩结构再次向上触发，不把突破当场追价"
+          ],
+          "data_as_of_ms": 1796180400000,
+          "source": "Binance U本位永续",
+          "stage": "waiting_confirmation",
+          "importance": "⭐ 较高关注",
+          "proximity": "距关注位约 2.92 ATR",
+          "distance_atr": 2.9236499068901343,
+          "missing_confirmation": "等待回踩结束、重新突破关注位并出现跟进",
+          "notify_reason": "评分已达 78 分确认层",
+          "aligned_timeframes": [
+            "15m"
+          ],
+          "chart_url": "charts/AGT-USDT-15m-f0912cf02f39.png"
+        }
+      ]
+    },
+    {
+      "symbol": "TAO-USDT",
+      "display_symbol": "TAO",
+      "rank": 29,
+      "last_price": 180.43,
+      "change_24h_percent": -2.723,
+      "quote_volume_24h": 64781306.39,
+      "candidates": [
+        {
+          "id": "TAO-USDT-4h-072bfdf02e7b",
+          "timeframe": "4h",
+          "direction": "neutral",
+          "score": 73,
+          "setup": "长期横盘压缩/箱体末端",
+          "regime": "未分类",
+          "analysis_price": 181.67,
+          "trigger": 190.31,
+          "invalidation": 175.6,
+          "reasons": [
+            "连续 36 根K线方向效率仅 0.03",
+            "平均K线重叠率 77%，方向反转占比 59%",
+            "整个箱体高度约 4.1 倍中位K线波幅",
+            "等待箱体任一侧有效突破和跟进，不预判方向"
+          ],
+          "data_as_of_ms": 1796155200000,
+          "source": "Binance U本位永续",
+          "stage": "forming",
+          "importance": "👀 提前留意",
+          "proximity": "距关注位约 1.39 ATR",
+          "distance_atr": 1.3899702312800535,
+          "missing_confirmation": "等待任一边界突破，且后续完成K线给出跟进",
+          "notify_reason": "形态尚在形成，但价格已进入0.75 ATR关注区",
+          "aligned_timeframes": [
+            "4h"
+          ],
+          "chart_url": "charts/TAO-USDT-4h-072bfdf02e7b.png"
+        },
+        {
+          "id": "TAO-USDT-1h-065833cf24f0",
+          "timeframe": "1h",
+          "direction": "short",
+          "score": 71,
+          "setup": "强启动后首次收敛/旗形候选",
+          "regime": "未分类",
+          "analysis_price": 180.82,
+          "trigger": 180.28,
+          "invalidation": 182.22,
+          "reasons": [
+            "5根启动段位移 2.29 倍基准波幅",
+            "随后3根收敛区仅占启动区间 27%",
+            "收敛区保留了启动位移的 89%",
+            "启动段均量约为此前中位量的 0.84 倍"
+          ],
+          "data_as_of_ms": 1796176800000,
+          "source": "Binance U本位永续",
+          "stage": "forming",
+          "importance": "👀 提前留意",
+          "proximity": "距关注位约 0.25 ATR，已经较近",
+          "distance_atr": 0.24534302589731571,
+          "missing_confirmation": "等待突破结构边界和后续跟进，不在形态内部猜方向",
+          "notify_reason": "形态尚在形成，但价格已进入0.75 ATR关注区",
+          "aligned_timeframes": [
+            "1h"
+          ],
+          "chart_url": "charts/TAO-USDT-1h-065833cf24f0.png"
+        }
+      ]
+    },
+    {
+      "symbol": "PIEVERSE-USDT",
+      "display_symbol": "PIEVERSE",
+      "rank": 30,
+      "last_price": 2.9024,
+      "change_24h_percent": -12.03,
+      "quote_volume_24h": 71378776.8074,
+      "candidates": [
+        {
+          "id": "PIEVERSE-USDT-4h-184b520b1750",
+          "timeframe": "4h",
+          "direction": "short",
+          "score": 78,
+          "setup": "区间向下突破后的首次回踩候选",
+          "regime": "未分类",
+          "analysis_price": 2.8415,
+          "trigger": 2.7665,
+          "invalidation": 3.4673,
+          "reasons": [
+            "20根K线区间向下突破并收在区间外",
+            "突破后5根内反抽原下沿但收盘受阻",
+            "等待反抽结构再次向下触发，不把突破当场追价"
+          ],
+          "data_as_of_ms": 1796155200000,
+          "source": "Binance U本位永续",
+          "stage": "waiting_confirmation",
+          "importance": "⭐ 较高关注",
+          "proximity": "距关注位约 0.23 ATR，已经较近",
+          "distance_atr": 0.2336011960381229,
+          "missing_confirmation": "等待回踩结束、重新突破关注位并出现跟进",
+          "notify_reason": "评分已达 78 分确认层",
+          "aligned_timeframes": [
+            "4h"
+          ],
+          "chart_url": "charts/PIEVERSE-USDT-4h-184b520b1750.png"
+        }
+      ]
+    }
+  ],
+  "disclaimer": "仅供价格行为研究与计划，不构成收益承诺、投资建议或自动下单指令。规则匹配度不是胜率。"
+}
